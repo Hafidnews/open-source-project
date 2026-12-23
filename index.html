@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A free, simple Somali social media caption studio that works in your browser.">
+  <title>Haafid Somali Caption Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark">H</span><div><strong>Haafid Studio</strong><small>Somali Caption Studio</small></div></div>
+    <a class="github-link" href="https://github.com/hafidnews" target="_blank" rel="noreferrer">GitHub ↗</a>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">FREE • SIMPLE • BROWSER-BASED</p>
+      <h1>Make your next post<br><span>stand out.</span></h1>
+      <p class="intro">Create and customize Somali captions for your business and social media posts. No account or API key required.</p>
+    </section>
+
+    <section class="workspace" aria-labelledby="studio-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">CAPTION WORKSPACE</p><h2 id="studio-title">Create a caption</h2></div>
+        <span class="status"><i></i> Works offline</span>
+      </div>
+
+      <label for="topic">What are you posting about?</label>
+      <input id="topic" type="text" maxlength="80" placeholder="Tusaale: dhar cusub, telefoon, adeeg..." />
+
+      <label for="category">Choose a caption style</label>
+      <select id="category">
+        <option value="business">Ganacsi / Business</option>
+        <option value="product">Badeeco cusub / New product</option>
+        <option value="promotion">Dalab gaar ah / Promotion</option>
+        <option value="engagement">Su'aal / Engagement</option>
+      </select>
+
+      <div class="actions">
+        <button id="generate" class="primary">Generate caption</button>
+        <button id="surprise" class="secondary" type="button">Surprise me</button>
+      </div>
+
+      <label for="output">Your caption (you can edit it)</label>
+      <textarea id="output" rows="6" maxlength="1000" placeholder="Caption-kaagu halkan ayuu ka muuqan doonaa..."></textarea>
+      <div class="bottom-row">
+        <span id="counter">0 / 1000 characters</span>
+        <button id="copy" class="copy" type="button">Copy caption</button>
+      </div>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="tips">
+      <h2>Talooyin yar yar</h2>
+      <div class="tip-grid">
+        <article><span>01</span><h3>Ku dar faahfaahin</h3><p>Sheeg waxa badeecaddaadu tahay iyo faa'iidada ay leedahay.</p></article>
+        <article><span>02</span><h3>Ku dar wicitaan</h3><p>U sheeg dadka tallaabada xigta: fariin dir, wac, ama booqo.</p></article>
+        <article><span>03</span><h3>Hubi qoraalka</h3><p>Ka hor intaadan daabicin, sax qiimaha, lambarka, iyo faahfaahinta.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>Made as a free open-source starter project by <strong>hafidnews</strong>.</p><p>Captions are templates. Review and customize them before publishing.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
